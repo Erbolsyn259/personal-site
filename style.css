@@ -57,7 +57,7 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
-  font-size: 1rem;
+  font-size: 18px;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -139,7 +139,7 @@ main {
 }
 
 .section {
-  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
 }
 
 .section:last-child {
@@ -203,10 +203,21 @@ main {
 
 .brand-name {
   font-size: 0.95rem;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .brand-name span {
   color: var(--muted);
+}
+
+.brand-short {
+  display: none;
 }
 
 /* nav */
@@ -339,7 +350,13 @@ main {
 }
 
 /* ---------- mobile nav ---------- */
-@media (max-width: 860px) {
+@media (max-width: 768px) {
+  .brand-full {
+    display: none;
+  }
+  .brand-short {
+    display: inline;
+  }
   .menu-toggle {
     display: inline-flex;
   }
@@ -366,9 +383,12 @@ main {
     pointer-events: auto;
   }
   .nav-link {
-    padding: 0.85rem 0.75rem;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    padding: 0.9rem 0.75rem;
     border-radius: var(--radius-sm);
-    font-size: 0.95rem;
+    font-size: 1rem;
   }
   .nav-link[aria-current="page"]::after {
     left: 0.75rem;
@@ -377,6 +397,13 @@ main {
     width: 6px;
     height: 6px;
     border-radius: 50%;
+  }
+}
+
+/* hide the toggle above the mobile breakpoint */
+@media (min-width: 769px) {
+  .menu-toggle {
+    display: none;
   }
 }
 
@@ -572,6 +599,50 @@ main {
 }
 .term-body .out {
   color: var(--muted);
+}
+
+/* home summary cards */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+@media (max-width: 980px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 520px) {
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+.summary-card .card-icon {
+  margin-bottom: 0.4rem;
+}
+.summary-card h3 {
+  color: var(--text-strong);
+}
+.summary-card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  flex: 1;
+}
+.summary-card .read-more {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--accent);
+  margin-top: 0.25rem;
+}
+.summary-card:hover .read-more {
+  color: var(--text-strong);
 }
 
 /* ---------- buttons ---------- */

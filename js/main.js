@@ -43,7 +43,10 @@
       <div class="container header-inner">
         <a class="brand" href="${prefix}index.html" aria-label="Yerbolsyn Omirzak — home">
           <span class="brand-mark" aria-hidden="true"></span>
-          <span class="brand-name"><span data-i18n="brand">Yerbolsyn Omirzak</span> <span class="muted" data-i18n="tagline">IS Student · Information Security</span></span>
+          <span class="brand-name">
+            <span class="brand-full"><span data-i18n="brand">Yerbolsyn Omirzak</span> <span class="muted" data-i18n="tagline">IS Student · Information Security</span></span>
+            <span class="brand-short" data-i18n="brandShort">Y. Omirzak</span>
+          </span>
         </a>
         <nav class="primary-nav" id="primary-nav" aria-label="Primary">
           ${navLinks}
@@ -90,13 +93,15 @@
     function close() {
       nav.classList.remove("open");
       toggle.setAttribute("aria-expanded", "false");
-      toggle.setAttribute("aria-label", toggle.getAttribute("aria-label").replace(/Close menu/, "Open menu"));
+      toggle.setAttribute("aria-label", openLabel);
     }
     function open() {
       nav.classList.add("open");
       toggle.setAttribute("aria-expanded", "true");
-      toggle.setAttribute("aria-label", "Close menu");
+      toggle.setAttribute("aria-label", closeLabel);
     }
+    const openLabel = toggle.getAttribute("aria-label") || "Open menu";
+    const closeLabel = openLabel.replace(/Open menu/i, "Close menu");
 
     toggle.addEventListener("click", () => {
       const expanded = toggle.getAttribute("aria-expanded") === "true";
@@ -116,7 +121,7 @@
       }
     });
     window.addEventListener("resize", () => {
-      if (window.innerWidth > 860) close();
+      if (window.innerWidth > 768) close();
     });
   }
 

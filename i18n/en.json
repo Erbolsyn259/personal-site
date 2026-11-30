@@ -9,6 +9,7 @@
     "contact": { "title": "Contact & Privacy — Yerbolsyn Omirzak", "description": "Contact links and privacy statement for Yerbolsyn Omirzak's portfolio." }
   },
   "brand": "Yerbolsyn Omirzak",
+  "brandShort": "Y. Omirzak",
   "tagline": "IS Student · Information Security",
   "nav": {
     "home": "Home",
@@ -25,7 +26,13 @@
     "greeting": "Welcome",
     "intro": "I'm Yerbolsyn Omirzak, an Information Systems student at KBTU focused on information security. This portfolio is a small, honest place to share what I study, what I'm interested in, and what I'm working on.",
     "pickLanguage": "Choose a language for this site:",
-    "goToProjects": "See projects"
+    "goToProjects": "See projects",
+    "cardsTitle": "Explore",
+    "readMore": "Read more",
+    "cardEducation": "Studying Information Systems at KBTU with a focus on security.",
+    "cardSubjects": "Security-focused subjects including OS, network and C++ skills.",
+    "cardInterests": "Gardening, cybersecurity, films, music and an OS security project.",
+    "cardPlans": "Growing into DevOps, cryptography and blockchain next."
   },
   "education": {
     "title": "Education",
