@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <meta name="description" content="Personal portfolio of Yerbolsyn Omirzak, Information Systems student at KBTU focused on information security." />
+    <meta name="color-scheme" content="dark" />
+    <title>Yerbolsyn Omirzak — Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body data-page="home">
+    <main id="main">
+      <div class="container">
+        <section class="hero" data-fade>
+          <div class="hero-grid">
+            <div>
+              <span class="eyebrow" data-i18n="home.greeting">Welcome</span>
+              <h1 class="hero-title">
+                Yerbolsyn Omirzak<span class="cursor">_</span>
+              </h1>
+              <p class="hero-sub" data-i18n="home.intro">
+                I'm Yerbolsyn Omirzak, an Information Systems student at KBTU focused on information security.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="pages/projects.html" data-i18n="home.goToProjects">See projects</a>
+                <a class="btn" href="pages/contact.html" data-i18n="nav.contact">Contact</a>
+              </div>
+
+              <div class="mt-3">
+                <p class="muted mono" style="font-size:0.85rem" data-i18n="home.pickLanguage">Choose a language for this site:</p>
+                <div class="lang-pick" role="group" aria-label="Language">
+                  <button class="lang-chip" type="button" data-lang-code="en" aria-pressed="true">English</button>
+                  <button class="lang-chip" type="button" data-lang-code="ru" aria-pressed="false">Русский</button>
+                  <button class="lang-chip" type="button" data-lang-code="kk" aria-pressed="false">Қазақша</button>
+                </div>
+              </div>
+            </div>
+
+            <aside class="term" aria-hidden="true">
+              <div class="term-bar">
+                <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                <span class="label">~/portfolio — bash</span>
+              </div>
+              <div class="term-body">
+                <div><span class="prompt">$</span> whoami</div>
+                <div class="out">yerbolsyn_omirzak</div>
+                <div><span class="prompt">$</span> cat .focus</div>
+                <div class="out">information_security</div>
+                <div><span class="prompt">$</span> uname -a</div>
+                <div class="out">KBTU-IS 2026</div>
+                <div><span class="prompt">$</span> ./greet.sh<span class="cursor">_</span></div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section" data-fade>
+          <span class="eyebrow" data-i18n="nav.education">Education</span>
+          <h2 data-i18n="education.title">Education</h2>
+          <p class="lede" data-i18n="education.kbtuName">Kazakh-British Technical University (KBTU)</p>
+          <a class="btn mt-2" href="pages/education.html" data-i18n="nav.education">Read more</a>
+        </section>
+
+        <section class="section" data-fade>
+          <span class="eyebrow" data-i18n="nav.subjects">Subjects</span>
+          <h2 data-i18n="subjects.title">Subjects</h2>
+          <p class="lede" data-i18n="subjects.intro">Subjects I have studied or am studying, with a focus on security.</p>
+          <a class="btn mt-2" href="pages/subjects.html" data-i18n="nav.subjects">Read more</a>
+        </section>
+      </div>
+    </main>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

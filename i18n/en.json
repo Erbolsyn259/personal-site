@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "home": { "title": "Yerbolsyn Omirzak — Personal Portfolio", "description": "Personal portfolio of Yerbolsyn Omirzak, Information Systems student at KBTU focused on information security." },
+    "education": { "title": "Education — Yerbolsyn Omirzak", "description": "Education history of Yerbolsyn Omirzak: KBTU Information Systems and previous school ShITiY." },
+    "subjects": { "title": "Subjects — Yerbolsyn Omirzak", "description": "Subjects studied by Yerbolsyn Omirzak with a focus on information security." },
+    "interests": { "title": "Interests & Achievements — Yerbolsyn Omirzak", "description": "Interests and achievements of Yerbolsyn Omirzak." },
+    "projects": { "title": "Projects — Yerbolsyn Omirzak", "description": "Projects by Yerbolsyn Omirzak." },
+    "plans": { "title": "Plans — Yerbolsyn Omirzak", "description": "Future plans of Yerbolsyn Omirzak: DevOps, cryptography, blockchain." },
+    "contact": { "title": "Contact & Privacy — Yerbolsyn Omirzak", "description": "Contact links and privacy statement for Yerbolsyn Omirzak's portfolio." }
+  },
+  "brand": "Yerbolsyn Omirzak",
+  "tagline": "IS Student · Information Security",
+  "nav": {
+    "home": "Home",
+    "education": "Education",
+    "subjects": "Subjects",
+    "interests": "Interests",
+    "projects": "Projects",
+    "plans": "Plans",
+    "contact": "Contact"
+  },
+  "langLabel": "Language",
+  "menuToggle": "Open menu",
+  "home": {
+    "greeting": "Welcome",
+    "intro": "I'm Yerbolsyn Omirzak, an Information Systems student at KBTU focused on information security. This portfolio is a small, honest place to share what I study, what I'm interested in, and what I'm working on.",
+    "pickLanguage": "Choose a language for this site:",
+    "goToProjects": "See projects"
+  },
+  "education": {
+    "title": "Education",
+    "kbtuName": "Kazakh-British Technical University (KBTU)",
+    "kbtuProgram": "Information Systems (IS)",
+    "kbtuFocus": "Focus: information security",
+    "kbtuStatus": "Current student",
+    "shitName": "ShITiY",
+    "shitDesc": "Previous school",
+    "timeline": "Timeline"
+  },
+  "subjects": {
+    "title": "Subjects",
+    "intro": "Subjects I have studied or am studying, with a focus on security.",
+    "osSecurity": "Operating Systems Security",
+    "osSecurityDesc": "Core security concepts for modern operating systems.",
+    "networkSecurity": "Network Security",
+    "networkSecurityDesc": "Protecting networks, traffic and infrastructure.",
+    "cyberFund": "Cybersecurity Fundamentals",
+    "cyberFundDesc": "Foundational principles of cybersecurity.",
+    "cpp": "C++",
+    "cppDesc": "Strong practical skills.",
+    "other": "Other CS subjects",
+    "otherDesc": "Basic computer science subjects across the curriculum."
+  },
+  "interests": {
+    "title": "Interests & Achievements",
+    "gardening": "Gardening",
+    "gardeningDesc": "Growing plants and caring for a small garden.",
+    "esports": "Former esports player (Brawl Stars)",
+    "esportsDesc": "Competitive Brawl Stars experience.",
+    "cyber": "Cybersecurity",
+    "cyberDesc": "Learning and practicing security.",
+    "films": "Films & series",
+    "filmsDesc": "Dark fantasy, indie and horror — the story matters most.",
+    "music": "Music",
+    "musicDesc": "Listening across genres.",
+    "achievementTitle": "Achievement",
+    "achievement": "One project on operating systems security.",
+    "achievementPlaceholder": "[TODO: describe the project]"
+  },
+  "projects": {
+    "title": "Projects",
+    "osProject": "Operating Systems Security Project",
+    "osProjectPlaceholder": "[TODO: describe the project]",
+    "viewOnGithub": "View on GitHub"
+  },
+  "plans": {
+    "title": "Plans",
+    "intro": "Areas I want to grow into next.",
+    "devops": "DevOps",
+    "devopsDesc": "Automation, deployment and reliable infrastructure.",
+    "crypto": "Cryptography",
+    "cryptoDesc": "The math and practice of secure communication.",
+    "blockchain": "Blockchain",
+    "blockchainDesc": "Distributed ledgers and trustless systems."
+  },
+  "contact": {
+    "title": "Contact & Privacy",
+    "contactText": "You can find me on GitHub below.",
+    "github": "GitHub",
+    "githubUrl": "https://github.com/Erbolsyn259",
+    "privacyTitle": "Privacy",
+    "privacyText": "This is a static website with no backend, no database, no login and no analytics. No personal data such as phone number, email, home address or grades is stored or collected. Your language choice is saved only in your own browser (localStorage) and can be cleared at any time."
+  },
+  "footer": {
+    "name": "Yerbolsyn Omirzak",
+    "rights": "All rights reserved.",
+    "builtWith": "Static site · HTML · CSS · JavaScript"
+  },
+  "lang": {
+    "en": "English",
+    "ru": "Русский",
+    "kk": "Қазақша"
+  }
+}
