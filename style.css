@@ -135,6 +135,11 @@ code,
   min-width: 0;
 }
 
+.site-header .container {
+  width: min(calc(100% - 2rem), 1400px);
+  max-width: 1400px;
+}
+
 main {
   padding-block: clamp(2rem, 4vw, 4rem) clamp(3rem, 6vw, 6rem);
 }
@@ -187,7 +192,7 @@ main {
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  flex: 1 1 auto;
+  flex: 0 1 360px;
   min-width: 0;
   font-family: var(--font-mono);
   color: var(--text-strong);
@@ -237,7 +242,8 @@ main {
   display: flex;
   align-items: center;
   gap: 0.25rem;
-  flex: 0 1 auto;
+  flex: 1 1 auto;
+  justify-content: flex-end;
   min-width: 0;
 }
 
@@ -278,6 +284,7 @@ main {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  flex: 0 0 auto;
 }
 
 .lang-selector {
@@ -422,6 +429,16 @@ main {
 @media (min-width: 1100px) {
   .menu-toggle {
     display: none;
+  }
+}
+
+@media (min-width: 1100px) and (max-width: 1280px) {
+  .brand {
+    flex-basis: 300px;
+  }
+  .nav-link {
+    padding-inline: 0.5rem;
+    font-size: 0.8rem;
   }
 }
 

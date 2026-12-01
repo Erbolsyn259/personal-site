@@ -121,7 +121,7 @@
       }
     });
     window.addEventListener("resize", () => {
-      if (window.innerWidth > 768) close();
+      if (window.innerWidth > 1099) close();
     });
   }
 
