@@ -66,7 +66,8 @@ python3 -m http.server 8000
 npx serve .
 ```
 
-Then open <http://localhost:8000> in your browser.
+Then open (https://yerbolsyn.page.gd/index.html) in your browser.
+Then open  in your browser.
 
 ## How to deploy
 
