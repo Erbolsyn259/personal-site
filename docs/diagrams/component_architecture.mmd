@@ -1,0 +1,19 @@
+flowchart LR
+    subgraph Browser
+        HTML["index.html and pages/*.html<br/>semantic HTML, shared header/footer"]
+        CSS["style.css<br/>dark theme, responsive layout"]
+        MAIN["js/main.js<br/>mobile menu, UI behaviour"]
+        I18N["js/i18n.js<br/>language loading and switching"]
+        LS[("localStorage<br/>saved language")]
+    end
+    subgraph Static_host["InfinityFree static hosting (HTTPS)"]
+        JSON["i18n/en.json, ru.json, kk.json<br/>all site text"]
+        ASSETS["assets/<br/>profile.jpg, favicon.svg"]
+    end
+    HTML --> CSS
+    HTML --> MAIN
+    HTML --> I18N
+    HTML --> ASSETS
+    I18N --> JSON
+    I18N <--> LS
+    MAIN --> HTML

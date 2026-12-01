@@ -1,0 +1,24 @@
+sequenceDiagram
+    actor V as Visitor
+    participant P as HTML page
+    participant M as main.js
+    participant I as i18n.js
+    participant S as localStorage
+    participant J as Language JSON files
+
+    V->>P: Opens any page
+    P->>M: DOMContentLoaded
+    M->>I: init()
+    I->>S: read saved language
+    S-->>I: kk / ru / en or nothing
+    Note over I: If nothing saved, default is English
+    I->>J: fetch selected language file
+    J-->>I: translations
+    I->>P: apply texts, page title, meta description, html lang
+
+    V->>P: Chooses another language in the selector
+    P->>I: setLanguage(lang)
+    I->>S: save lang
+    I->>J: fetch selected language file
+    J-->>I: translations
+    I->>P: update page content (same page, same URL)
