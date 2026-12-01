@@ -1,7 +1,7 @@
 {
   "meta": {
     "home": { "title": "Yerbolsyn Omirzak — Personal Portfolio", "description": "Personal portfolio of Yerbolsyn Omirzak, Information Systems student at KBTU focused on information security." },
-    "education": { "title": "Education — Yerbolsyn Omirzak", "description": "Education history of Yerbolsyn Omirzak: KBTU Information Systems and previous school ShITiY." },
+    "education": { "title": "Education — Yerbolsyn Omirzak", "description": "Education history of Yerbolsyn Omirzak: KBTU Information Systems and School-Lyceum No. 15 named after D. I. Mendeleev, Shymkent." },
     "subjects": { "title": "Subjects — Yerbolsyn Omirzak", "description": "Subjects studied by Yerbolsyn Omirzak with a focus on information security." },
     "interests": { "title": "Interests & Achievements — Yerbolsyn Omirzak", "description": "Interests and achievements of Yerbolsyn Omirzak." },
     "projects": { "title": "Projects — Yerbolsyn Omirzak", "description": "Projects by Yerbolsyn Omirzak." },
@@ -32,7 +32,7 @@
     "cardsTitle": "Explore",
     "readMore": "Read more",
     "cardEducation": "Studying Information Systems with a focus on security.",
-    "cardSubjects": "Security-focused subjects including OS, network and C++ skills.",
+    "cardSubjects": "I study web development, databases and C++.",
     "cardInterests": "Gardening, cybersecurity, films, music and an OS security project.",
     "cardPlans": "Growing into DevOps, cryptography and blockchain next."
   },
@@ -42,23 +42,31 @@
     "kbtuProgram": "Information Systems (IS)",
     "kbtuFocus": "Focus: information security",
     "kbtuStatus": "Current student",
-    "shitName": "ShITiY",
-    "shitDesc": "Previous school",
+    "schoolName": "School-Lyceum No. 15 named after D. I. Mendeleev, Shymkent",
+    "languagesTitle": "Languages",
+    "languageKazakh": "Kazakh",
+    "languageRussian": "Russian",
+    "languageEnglish": "English",
+    "levelC2": "C2",
+    "levelB2": "B2",
+    "selfAssessed": "self-assessed",
     "timeline": "Timeline"
   },
   "subjects": {
     "title": "Subjects",
     "intro": "Subjects I have studied or am studying, with a focus on security.",
     "osSecurity": "Operating Systems Security",
-    "osSecurityDesc": "Core security concepts for modern operating systems.",
     "networkSecurity": "Network Security",
-    "networkSecurityDesc": "Protecting networks, traffic and infrastructure.",
     "cyberFund": "Cybersecurity Fundamentals",
-    "cyberFundDesc": "Foundational principles of cybersecurity.",
-    "cpp": "C++",
-    "cppDesc": "Strong practical skills.",
-    "other": "Other CS subjects",
-    "otherDesc": "Basic computer science subjects across the curriculum."
+    "webDevelopment": "Web Development",
+    "databases": "Databases",
+    "algorithms": "Algorithms and Data Structures (C++)",
+    "programmingLanguagesTitle": "Programming languages",
+    "programmingCpp": "C++",
+    "programmingPython": "Python",
+    "programmingJava": "Java",
+    "strong": "Strong",
+    "basic": "Basic"
   },
   "interests": {
     "title": "Interests & Achievements",
