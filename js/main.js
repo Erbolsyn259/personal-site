@@ -60,7 +60,7 @@
           </div>
           <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
             <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
-            <span data-i18n="menuToggle">Menu</span>
+            <span class="menu-label visually-hidden" data-i18n="menuToggle">Open menu</span>
           </button>
         </div>
       </div>
@@ -93,12 +93,12 @@
     function close() {
       nav.classList.remove("open");
       toggle.setAttribute("aria-expanded", "false");
-      toggle.setAttribute("aria-label", openLabel);
+      toggle.setAttribute("aria-label", toggle.dataset.openLabel || openLabel);
     }
     function open() {
       nav.classList.add("open");
       toggle.setAttribute("aria-expanded", "true");
-      toggle.setAttribute("aria-label", closeLabel);
+      toggle.setAttribute("aria-label", toggle.dataset.closeLabel || closeLabel);
     }
     const openLabel = toggle.getAttribute("aria-label") || "Open menu";
     const closeLabel = openLabel.replace(/Open menu/i, "Close menu");

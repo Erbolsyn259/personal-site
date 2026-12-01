@@ -22,9 +22,12 @@
               <h1 class="hero-title">
                 Yerbolsyn Omirzak<span class="cursor">_</span>
               </h1>
-              <p class="hero-sub" data-i18n="home.intro">
-                I'm Yerbolsyn Omirzak, an Information Systems student at KBTU focused on information security.
-              </p>
+              <div class="intro-row">
+                <img class="profile-avatar" src="assets/profile.jpg" alt="Portrait of Yerbolsyn Omirzak" data-i18n-attr="home.avatarAlt|alt" />
+                <p class="hero-sub" data-i18n="home.intro">
+                  I'm Yerbolsyn Omirzak, an Information Systems student at KBTU focused on information security.
+                </p>
+              </div>
               <div class="hero-actions">
                 <a class="btn btn-primary" href="pages/projects.html" data-i18n="home.goToProjects">See projects</a>
                 <a class="btn" href="pages/contact.html" data-i18n="nav.contact">Contact</a>
@@ -62,30 +65,31 @@
           <span class="eyebrow" data-i18n="home.cardsTitle">Explore</span>
           <h2 data-i18n="home.cardsTitle">Explore</h2>
           <div class="summary-grid">
-            <a class="card summary-card" href="pages/education.html">
+            <article class="card summary-card">
               <span class="card-icon" aria-hidden="true">🎓</span>
               <h3 data-i18n="nav.education">Education</h3>
-              <p data-i18n="home.cardEducation">Studying Information Systems at KBTU with a focus on security.</p>
-              <span class="read-more" data-i18n="home.readMore">Read more →</span>
-            </a>
-            <a class="card summary-card" href="pages/subjects.html">
+              <p><a class="inline-link" href="https://kbtu.edu.kz/en/" target="_blank" rel="noopener noreferrer" data-i18n="education.kbtuName">Kazakh-British Technical University (KBTU)</a></p>
+              <p data-i18n="home.cardEducation">Studying Information Systems with a focus on security.</p>
+              <a class="read-more" href="pages/education.html" data-i18n="home.readMore">Read more →</a>
+            </article>
+            <article class="card summary-card">
               <span class="card-icon" aria-hidden="true">⬢</span>
               <h3 data-i18n="nav.subjects">Subjects</h3>
               <p data-i18n="home.cardSubjects">Security-focused subjects including OS, network and C++ skills.</p>
-              <span class="read-more" data-i18n="home.readMore">Read more →</span>
-            </a>
-            <a class="card summary-card" href="pages/interests.html">
+              <a class="read-more" href="pages/subjects.html" data-i18n="home.readMore">Read more →</a>
+            </article>
+            <article class="card summary-card">
               <span class="card-icon" aria-hidden="true">🌱</span>
               <h3 data-i18n="nav.interests">Interests</h3>
               <p data-i18n="home.cardInterests">Gardening, cybersecurity, films, music and an OS security project.</p>
-              <span class="read-more" data-i18n="home.readMore">Read more →</span>
-            </a>
-            <a class="card summary-card" href="pages/plans.html">
+              <a class="read-more" href="pages/interests.html" data-i18n="home.readMore">Read more →</a>
+            </article>
+            <article class="card summary-card">
               <span class="card-icon" aria-hidden="true">⟳</span>
               <h3 data-i18n="nav.plans">Plans</h3>
               <p data-i18n="home.cardPlans">Growing into DevOps, cryptography and blockchain next.</p>
-              <span class="read-more" data-i18n="home.readMore">Read more →</span>
-            </a>
+              <a class="read-more" href="pages/plans.html" data-i18n="home.readMore">Read more →</a>
+            </article>
           </div>
         </section>
       </div>

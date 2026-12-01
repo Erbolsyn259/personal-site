@@ -22,14 +22,16 @@
   },
   "langLabel": "Language",
   "menuToggle": "Open menu",
+  "menuClose": "Close menu",
   "home": {
     "greeting": "Welcome",
     "intro": "I'm Yerbolsyn Omirzak, an Information Systems student at KBTU focused on information security. This portfolio is a small, honest place to share what I study, what I'm interested in, and what I'm working on.",
+    "avatarAlt": "Portrait of Yerbolsyn Omirzak",
     "pickLanguage": "Choose a language for this site:",
     "goToProjects": "See projects",
     "cardsTitle": "Explore",
     "readMore": "Read more",
-    "cardEducation": "Studying Information Systems at KBTU with a focus on security.",
+    "cardEducation": "Studying Information Systems with a focus on security.",
     "cardSubjects": "Security-focused subjects including OS, network and C++ skills.",
     "cardInterests": "Gardening, cybersecurity, films, music and an OS security project.",
     "cardPlans": "Growing into DevOps, cryptography and blockchain next."
@@ -61,24 +63,24 @@
   "interests": {
     "title": "Interests & Achievements",
     "gardening": "Gardening",
-    "gardeningDesc": "Growing plants and caring for a small garden.",
+    "gardeningDesc": "Gardening is my hobby.",
     "esports": "Former esports player (Brawl Stars)",
-    "esportsDesc": "Competitive Brawl Stars experience.",
+    "esportsDesc": "Former esports player (Brawl Stars).",
     "cyber": "Cybersecurity",
-    "cyberDesc": "Learning and practicing security.",
+    "cyberDesc": "My main field of study and interest.",
     "films": "Films & series",
-    "filmsDesc": "Dark fantasy, indie and horror — the story matters most.",
+    "filmsDesc": "Dark fantasy, indie and horror. The story matters most to me.",
     "music": "Music",
-    "musicDesc": "Listening across genres.",
+    "musicDesc": "Music is part of my daily life.",
     "achievementTitle": "Achievement",
-    "achievement": "One project on operating systems security.",
-    "achievementPlaceholder": "[TODO: describe the project]"
+    "achievement": "A project on operating system security architecture, built on virtual machines. I configured a firewall and SSH connections so that three parts of a company's system (the database, the frontend and the operating/application part) could communicate securely. For each part I designed the directory structure, set access permissions and roles, and configured logging.",
+    "achievementPlaceholder": "Source code is not published."
   },
   "projects": {
     "title": "Projects",
     "osProject": "Operating Systems Security Project",
-    "osProjectPlaceholder": "[TODO: describe the project]",
-    "viewOnGithub": "View on GitHub"
+    "osProjectPlaceholder": "A project on operating system security architecture, built on virtual machines. I configured a firewall and SSH connections so that three parts of a company's system (the database, the frontend and the operating/application part) could communicate securely. For each part I designed the directory structure, set access permissions and roles, and configured logging.",
+    "projectNote": "Source code is not published."
   },
   "plans": {
     "title": "Plans",

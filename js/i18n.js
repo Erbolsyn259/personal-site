@@ -29,7 +29,8 @@
   }
 
   async function loadDict(lang) {
-    const res = await fetch(`i18n/${lang}.json`, { cache: "no-cache" });
+    const prefix = window.location.pathname.includes("/pages/") ? "../" : "";
+    const res = await fetch(`${prefix}i18n/${lang}.json`, { cache: "no-cache" });
     if (!res.ok) throw new Error(`Failed to load i18n/${lang}.json`);
     return res.json();
   }
@@ -98,6 +99,14 @@
     });
     const sel = document.querySelector(".lang-select");
     if (sel) sel.value = window.__lang;
+    const menuToggle = document.querySelector(".menu-toggle");
+    if (menuToggle) {
+      menuToggle.dataset.openLabel = dict.menuToggle;
+      menuToggle.dataset.closeLabel = dict.menuClose;
+      if (menuToggle.getAttribute("aria-expanded") !== "true") {
+        menuToggle.setAttribute("aria-label", dict.menuToggle);
+      }
+    }
 
     // home language chips
     document.querySelectorAll(".lang-chip").forEach((chip) => {
