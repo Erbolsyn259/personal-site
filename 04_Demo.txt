@@ -1,0 +1,17 @@
+TSIS #01 - Demo information
+Student: Omirzak Yerbolsyn Alimzhanovich (KBTU, Information Systems)
+
+Public URL (HTTPS): https://yerbolsyn.page.gd/index.html
+Repository: https://github.com/Erbolsyn259/personal-site
+Vibe-coding platform: Bolt.new
+Final commit identifier: [PASTE THE LAST COMMIT HASH FROM GITHUB HERE]
+Launch date: 2026-12-01
+Test credentials: not required (the site has no login)
+
+Known limitations:
+- Hosted on free InfinityFree hosting: occasional downtime is possible, and automated clients may see a browser-check page.
+- No contact form (static site); contact is the public GitHub profile.
+- The source code of the operating systems security project is not published.
+- Translations (Kazakh, Russian, English) were reviewed by the author; automated translation assisted.
+- Language levels are self-assessed.
+- No authentication (out of scope).
