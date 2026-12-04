@@ -36,6 +36,29 @@
     "cardInterests": "Садоводство, кибербезопасность, фильмы, музыка и проект по безопасности ОС.",
     "cardPlans": "Дальше — DevOps, криптография и блокчейн."
   },
+  "terminal": {
+    "windowTitle": "интерактивная оболочка",
+    "prompt": "visitor@yerbolsyn:~$",
+    "inputLabel": "Введите команду терминала",
+    "submit": "Выполнить команду",
+    "quickCommandsLabel": "Быстрые команды",
+    "chooseLanguage": "Выберите язык:",
+    "commandNotFound": "Команда не найдена. Введите help.",
+    "helpLine": "Доступные команды: help, about, education, subjects, projects, plans, contact, lang",
+    "identity": "yerbolsyn_omirzak",
+    "focus": "information_security",
+    "linkText": "Открыть раздел →",
+    "commands": {
+      "help": "help",
+      "about": "about",
+      "education": "education",
+      "subjects": "subjects",
+      "projects": "projects",
+      "plans": "plans",
+      "contact": "contact",
+      "lang": "lang"
+    }
+  },
   "education": {
     "title": "Образование",
     "kbtuName": "Казахстанско-Британский технический университет (KBTU)",
@@ -50,7 +73,8 @@
     "levelC2": "C2",
     "levelB2": "B2",
     "selfAssessed": "самооценка",
-    "timeline": "Хронология"
+    "timeline": "Хронология",
+    "plansSummary": "DevOps · Криптография · Блокчейн"
   },
   "subjects": {
     "title": "Предметы",
@@ -66,7 +90,10 @@
     "programmingPython": "Python",
     "programmingJava": "Java",
     "strong": "Сильный",
-    "basic": "Базовый"
+    "basic": "Базовый",
+    "securityGroup": "Безопасность",
+    "programmingGroup": "Программирование",
+    "webDataGroup": "Веб и данные"
   },
   "interests": {
     "title": "Интересы и достижения",

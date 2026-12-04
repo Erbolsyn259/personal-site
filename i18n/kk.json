@@ -36,6 +36,29 @@
     "cardInterests": "Бағбаншылық, киберқауіпсіздік, фильмдер, музыка және ОЖ қауіпсіздігі жобасы.",
     "cardPlans": "Әрі қарай — DevOps, криптография және блокчейн."
   },
+  "terminal": {
+    "windowTitle": "интерактивті қабық",
+    "prompt": "visitor@yerbolsyn:~$",
+    "inputLabel": "Терминал командасын енгізіңіз",
+    "submit": "Команданы орындау",
+    "quickCommandsLabel": "Жылдам командалар",
+    "chooseLanguage": "Тілді таңдаңыз:",
+    "commandNotFound": "Команда табылмады. help енгізіңіз.",
+    "helpLine": "Қолжетімді командалар: help, about, education, subjects, projects, plans, contact, lang",
+    "identity": "yerbolsyn_omirzak",
+    "focus": "information_security",
+    "linkText": "Бөлімді ашу →",
+    "commands": {
+      "help": "help",
+      "about": "about",
+      "education": "education",
+      "subjects": "subjects",
+      "projects": "projects",
+      "plans": "plans",
+      "contact": "contact",
+      "lang": "lang"
+    }
+  },
   "education": {
     "title": "Білім",
     "kbtuName": "Қазақ-Британ техникалық университеті (KBTU)",
@@ -50,7 +73,8 @@
     "levelC2": "C2",
     "levelB2": "B2",
     "selfAssessed": "өзін-өзі бағалау",
-    "timeline": "Уақыт кестесі"
+    "timeline": "Уақыт кестесі",
+    "plansSummary": "DevOps · Криптография · Блокчейн"
   },
   "subjects": {
     "title": "Пәндер",
@@ -66,7 +90,10 @@
     "programmingPython": "Python",
     "programmingJava": "Java",
     "strong": "Мықты",
-    "basic": "Негізгі"
+    "basic": "Негізгі",
+    "securityGroup": "Қауіпсіздік",
+    "programmingGroup": "Бағдарламалау",
+    "webDataGroup": "Веб және деректер"
   },
   "interests": {
     "title": "Қызығушылықтар мен жетістіктер",

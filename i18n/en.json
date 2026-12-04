@@ -36,6 +36,29 @@
     "cardInterests": "Gardening, cybersecurity, films, music and an OS security project.",
     "cardPlans": "Growing into DevOps, cryptography and blockchain next."
   },
+  "terminal": {
+    "windowTitle": "interactive shell",
+    "prompt": "visitor@yerbolsyn:~$",
+    "inputLabel": "Enter a terminal command",
+    "submit": "Run command",
+    "quickCommandsLabel": "Quick commands",
+    "chooseLanguage": "Choose a language:",
+    "commandNotFound": "Command not found. Type help.",
+    "helpLine": "Available commands: help, about, education, subjects, projects, plans, contact, lang",
+    "identity": "yerbolsyn_omirzak",
+    "focus": "information_security",
+    "linkText": "Open section →",
+    "commands": {
+      "help": "help",
+      "about": "about",
+      "education": "education",
+      "subjects": "subjects",
+      "projects": "projects",
+      "plans": "plans",
+      "contact": "contact",
+      "lang": "lang"
+    }
+  },
   "education": {
     "title": "Education",
     "kbtuName": "Kazakh-British Technical University (KBTU)",
@@ -50,7 +73,8 @@
     "levelC2": "C2",
     "levelB2": "B2",
     "selfAssessed": "self-assessed",
-    "timeline": "Timeline"
+    "timeline": "Timeline",
+    "plansSummary": "DevOps · Cryptography · Blockchain"
   },
   "subjects": {
     "title": "Subjects",
@@ -66,7 +90,10 @@
     "programmingPython": "Python",
     "programmingJava": "Java",
     "strong": "Strong",
-    "basic": "Basic"
+    "basic": "Basic",
+    "securityGroup": "Security",
+    "programmingGroup": "Programming",
+    "webDataGroup": "Web and data"
   },
   "interests": {
     "title": "Interests & Achievements",
